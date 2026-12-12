@@ -7,7 +7,13 @@
 
 ## 🚀 About Me
 
-I am an Undergraduate student that have a strong interest and passion for AI agents, multi-agent systems, and non-chat bots.Meanwhile, I’d be happy to get involved and contribute to some open-source projects. If we share similar interests, why not collaborate together 
+I'm an undergraduate student passionate about AI agents,
+multi-agent systems, and intelligent applications beyond chatbots.
+
+I enjoy building open-source projects and exploring how AI
+can solve real-world problems.
+
+If you share similar interests, let's collaborate!
 
 ## 📊 GitHub Stats
 
