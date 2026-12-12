@@ -25,23 +25,6 @@ If you share similar interests, let's collaborate!
 
 </div>
 
-## 💻 Most Used Languages
-
-<div align="center">
-
-<img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=realcarsonterry&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
-
-</div>
-
-## 🏆 GitHub Trophies
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=realcarsonterry&theme=tokyonight&no-frame=true&row=1&column=6" alt="GitHub Trophies" />
-
-</div>
-
-
 
 ## 💻 Tech Stack
 
