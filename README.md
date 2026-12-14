@@ -35,7 +35,7 @@ If you share similar interests, let's collaborate!
 ![React](https://img.shields.io/badge/-React-61DAFB?style=flat-square&logo=react&logoColor=black)
 ![Git](https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white)
 
-## 📫 Connect with Me
+## 📫 Connect with Me 
 
 <div align="center">
 
